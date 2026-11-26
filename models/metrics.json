@@ -1,0 +1,37 @@
+{
+  "r2": 0.9743,
+  "mae": 63077.92,
+  "rmse": 168077.51,
+  "mape": 10.11,
+  "n_estimators": 300,
+  "max_depth": 14,
+  "train_rows": 17536,
+  "test_rows": 4384,
+  "feature_importances": {
+    "competitor_price": 0.49373094432866194,
+    "price": 0.3532584041328244,
+    "store_id_enc": 0.05885016391949612,
+    "month": 0.03383713905854121,
+    "promotion": 0.023788008022294173,
+    "temperature": 0.010358840221284546,
+    "footfall": 0.009867842892691242,
+    "marketing_spend": 0.005640784795526142,
+    "day_of_week": 0.0048204461087896925,
+    "is_weekend": 0.0046281897215643,
+    "is_holiday": 0.0012190479883240086,
+    "category_enc": 1.8881000228280396e-07
+  },
+  "stores": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+  ],
+  "categories": [
+    "Apparel",
+    "Beauty",
+    "Electronics",
+    "Groceries",
+    "Home & Kitchen"
+  ]
+}
